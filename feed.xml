@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>La Guía Inmobiliaria</title>
+    <link>https://laguiainmobiliaria.github.io/la-guia-inmobiliaria</link>
+    <description>El podcast para asesores inmobiliarios que empiezan y para quienes ya venden: cómo captar, mostrar, negociar y cerrar, con las noticias del mercado inmobiliario en México. Episodios cortos, lunes, miércoles y viernes.</description>
+    <language>es-MX</language>
+    <copyright>La Guía Inmobiliaria</copyright>
+    <itunes:author>La Guía Inmobiliaria</itunes:author>
+    <itunes:summary>El podcast para asesores inmobiliarios que empiezan y para quienes ya venden: cómo captar, mostrar, negociar y cerrar, con las noticias del mercado inmobiliario en México.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://laguiainmobiliaria.github.io/la-guia-inmobiliaria/portada.jpg"/>
+    <itunes:category text="Business">
+      <itunes:category text="Investing"/>
+    </itunes:category>
+    <itunes:owner>
+      <itunes:name>La Guía Inmobiliaria</itunes:name>
+      <itunes:email>evolucion225@hotmail.com</itunes:email>
+    </itunes:owner>
+    <item>
+      <title>Captar sin perseguir: qué decir a un dueño que vende por su cuenta</title>
+      <description>Helen y Valeria explican cómo captar una propiedad sin perseguir a un dueño que vende por su cuenta en Guadalajara y la ZMG: llegar con tres comparables, el primer mensaje corto y honesto, revisar papeles básicos, hablar de la comisión con números y por escrito, y el dato del plan del Infonavit para 2027</description>
+      <enclosure url="https://muse.ai/podcasts/media/1378903718636786/d8548657-feaa-4f4a-b0fb-5ebaf99136df/ep-d978731c-ab1c-49a0-87b8-32c241a40cae.mp3" length="9730532" type="audio/mpeg"/>
+      <guid isPermaLink="false">4c7b0043-9aab-49e1-98a2-37dd9f3dc417</guid>
+      <pubDate>Fri, 25 Dec 2026 14:00:53 +0000</pubDate>
+      <itunes:duration>10:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Publicar en Marketplace que sí genera mensajes: portada, título y primer mensaje</title>
+      <description>Helen y Valeria explican cómo publicar una casa en Marketplace en Guadalajara y la ZMG para generar mensajes de compradores reales: la foto de portada que gana el toque, el título con zona y beneficio, el precio claro, la descripción en tres bloques sin dirección exacta y el primer mensaje ligero que termina en pregunta, con el dato de Tinsa de diciembre de 2026 sobre el inventario de vivienda nueva</description>
+      <enclosure url="https://muse.ai/podcasts/media/1378903718636786/d8548657-feaa-4f4a-b0fb-5ebaf99136df/ep-afdfbe44-74c9-4ab7-9ab2-5dddd8f7b846.mp3" length="11394020" type="audio/mpeg"/>
+      <guid isPermaLink="false">5f26ada7-04ec-4441-9390-9c516bc51383</guid>
+      <pubDate>Wed, 23 Dec 2026 14:01:33 +0000</pubDate>
+      <itunes:duration>11:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Prepara tu casa para venderla: lo que sí se recupera y lo que no</title>
+      <description>Helen y Valeria explican cómo preparar una casa para venderla mejor en Guadalajara y la ZMG sin gastar una fortuna: la regla del dos o tres por ciento, lo que sí se recupera como pintura, limpieza y reparaciones, lo que no como remodelar toda la cocina, y el dato de Tinsa de diciembre de 2026 sobre el inventario de vivienda nueva</description>
+      <enclosure url="https://muse.ai/podcasts/media/1378903718636786/d8548657-feaa-4f4a-b0fb-5ebaf99136df/ep-f89c0582-0820-41e9-a854-fb29d4d75814.mp3" length="10324580" type="audio/mpeg"/>
+      <guid isPermaLink="false">cbf5654f-8f1c-4095-b929-a02c621ba0b5</guid>
+      <pubDate>Mon, 21 Dec 2026 14:03:18 +0000</pubDate>
+      <itunes:duration>10:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>El seguimiento sin presionar: cómo retomar prospectos que dejaron de contestar</title>
+      <description>Helen y Valeria explican cómo dar seguimiento a prospectos que dejaron de contestar sin presionar, con la cadencia de un día, tres días, siete días y quince días, y la noticia de diciembre de 2026 de la tasa de Banxico en 6.25 por ciento</description>
+      <enclosure url="https://muse.ai/podcasts/media/1378903718636786/d8548657-feaa-4f4a-b0fb-5ebaf99136df/ep-7feaf37f-5808-4cd6-a2f8-b6175d6b8cec.mp3" length="9139940" type="audio/mpeg"/>
+      <guid isPermaLink="false">d650dea1-850a-4338-891b-3ed17c39e352</guid>
+      <pubDate>Fri, 18 Dec 2026 14:05:07 +0000</pubDate>
+      <itunes:duration>09:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La escritura y los gastos de cierre: cuánto cuesta cerrar además del precio</title>
+      <description>Helen y Valeria explican qué paga quien compra y qué paga quien vende al escriturar en Guadalajara y la ZMG, con el ejemplo 2026 de una casa de tres millones de pesos, el impuesto municipal, el notario, el Infonavit y la exención del impuesto sobre la renta</description>
+      <enclosure url="https://muse.ai/podcasts/media/1378903718636786/d8548657-feaa-4f4a-b0fb-5ebaf99136df/ep-d72de124-0f1d-4290-ad5e-8deaae0a424c.mp3" length="12074852" type="audio/mpeg"/>
+      <guid isPermaLink="false">5c98afc6-1462-434f-9c5e-42a6f87e08a9</guid>
+      <pubDate>Wed, 16 Dec 2026 14:03:34 +0000</pubDate>
+      <itunes:duration>12:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>El apartado y la promesa: cómo amarrar la compra sin perder tu dinero</title>
+      <description>Helen y Valeria explican la diferencia entre apartado y promesa de compraventa, cuánto se aparta en Guadalajara y la ZMG, la cláusula que protege tu dinero si el crédito no procede, y el dato de diciembre de 2026 del crédito tradicional de Infonavit</description>
+      <enclosure url="https://muse.ai/podcasts/media/1378903718636786/d8548657-feaa-4f4a-b0fb-5ebaf99136df/ep-bd33917a-188e-434f-a71b-afe880dc051a.mp3" length="9965310" type="audio/mpeg"/>
+      <guid isPermaLink="false">bfd4a77d-b92b-454b-95e8-d84ecd11223b</guid>
+      <pubDate>Mon, 14 Dec 2026 14:02:01 +0000</pubDate>
+      <itunes:duration>10:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La negociación: cómo responder cuando te ofrecen menos</title>
+      <description>Helen y Valeria explican cómo responder cuando un comprador ofrece menos por una casa, con las noticias del mercado inmobiliario de diciembre de 2026</description>
+      <enclosure url="https://muse.ai/podcasts/media/1378903718636786/d8548657-feaa-4f4a-b0fb-5ebaf99136df/ep-8e965813-c58d-4ee8-a49e-7378f2bf1f4c.mp3" length="8390142" type="audio/mpeg"/>
+      <guid isPermaLink="false">54b55846-b80e-49b7-a5c7-d5554bef3621</guid>
+      <pubDate>Fri, 11 Dec 2026 14:01:39 +0000</pubDate>
+      <itunes:duration>08:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La visita que vende: cómo mostrar una casa y convertir una visita en una oferta</title>
+      <description>Helen y Valeria explican cómo preparar y hacer una visita que convierta a un interesado en comprador, con las noticias del Infonavit de diciembre de 2026</description>
+      <enclosure url="https://muse.ai/podcasts/media/1378903718636786/d8548657-feaa-4f4a-b0fb-5ebaf99136df/ep-9eb758f0-b264-418d-b6bd-3a9e07e60e9e.mp3" length="8113662" type="audio/mpeg"/>
+      <guid isPermaLink="false">929344b3-08c4-45fe-ae7e-a3f23b3ef4fc</guid>
+      <pubDate>Wed, 09 Dec 2026 14:00:57 +0000</pubDate>
+      <itunes:duration>08:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Por dónde empiezas en el mundo inmobiliario</title>
+      <description>Helen y Valeria explican por dónde empiezas en el mundo inmobiliario</description>
+      <enclosure url="https://muse.ai/podcasts/media/1378903718636786/d8548657-feaa-4f4a-b0fb-5ebaf99136df/ep-5dec472e-0bcf-4cf4-b38b-a11941f4be64.mp3" length="8573694" type="audio/mpeg"/>
+      <guid isPermaLink="false">c318c048-acad-4f35-94cb-625e9c8a578c</guid>
+      <pubDate>Tue, 08 Dec 2026 03:14:45 +0000</pubDate>
+      <itunes:duration>08:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
